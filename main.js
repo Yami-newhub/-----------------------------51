@@ -1,5 +1,5 @@
 ```
-'use scrict';
+'use strict';
 
 let name = prompt(`Кодовое имя: `);
 let time = +prompt(`Время действия доступа: `);
